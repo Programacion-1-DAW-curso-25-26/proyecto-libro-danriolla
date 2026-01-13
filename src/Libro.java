@@ -41,4 +41,19 @@ public class Libro {
         return valoracion;
     }
 
+    public void mostrarInfo(){
+        if ((titulo != null) && (autor != null) && (numPaginas > 0)) {
+            System.out.println("El libro " + "'" + titulo + "'" + " de " + autor + " tiene " + numPaginas + " páginas.");
+
+            if (valoracion > -1){
+                System.out.println("Además tiene una valoración de " + valoracion + "/10.");
+            } else {
+                System.out.println("Además decir que este libro no tiene ninguna valoración. Podrías ser el primero.");
+            }
+
+        } else {
+            System.out.println("No se puede mostrar la información porque no se han introducido todos los datos.");
+        }
+    }
+
 }
